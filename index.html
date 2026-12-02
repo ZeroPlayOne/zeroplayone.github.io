@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bienvenida - ZeroPlayOne</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .contenedor {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+      max-width: 600px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .botones {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .boton-enlace {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 190px;
+      padding: 25px 15px;
+      border-radius: 15px;
+      background: white;
+      color: #0077ff;
+      text-decoration: none;
+      font-size: 1.15rem;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: transform 0.2s, background 0.3s, color 0.3s;
+    }
+
+    .boton-enlace:hover {
+      background: #0077ff;
+      color: white;
+      transform: translateY(-5px);
+    }
+
+    .emoji {
+      font-size: 3.5rem;
+      margin-bottom: 12px;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor">
+    <h1>¡Bienvenido!</h1>
+    <p>Selecciona una sección para continuar:</p>
+    
+    <div class="botones">
+      <!-- Cambia "/repo-apks/" por el nombre real de tu repositorio -->
+      <a href="https://zeroplayone.github.io/APK/" class="boton-enlace">
+        <span class="emoji">📱</span>
+        <span>APKs</span>
+      </a>
+
+      <!-- Cambia "/repo-suite/" por el nombre real de tu repositorio -->
+      <a href="https://zeroplayone.github.io/APK/BOX" class="boton-enlace">
+        <span class="emoji">🧰</span>
+        <span>Suite de aplicaciones</span>
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
